@@ -34,8 +34,8 @@ An interactive Power BI dashboard built using Microsoft's Financial Sample datas
 
 ## Project Files
 - `Financial Performance Dashboard.pbix` – Power BI report file.
-- `dashboard.png` – Main dashboard screenshot.
-- `business-insights.png` – Business insights screenshot.
+- `Dashboard.png` – Main dashboard screenshot.
+- `Business Insights.png` – Business insights screenshot.
 
 ## Purpose
 This project was created as part of my learning journey in Data Analytics and Business Intelligence, with a focus on transforming raw data into meaningful business insights.
